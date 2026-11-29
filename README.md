@@ -4,6 +4,8 @@ Rock Paper Scissors against the computer. First to 3 points wins.
 
 **[Play it →](https://denizsev.github.io/rock_paper_scissors/)**
 
+![Rock Paper Scissors demo](docs/demo.gif)
+
 ## Features
 
 - Score board, round result and a coloured flash for win, loss and draw
