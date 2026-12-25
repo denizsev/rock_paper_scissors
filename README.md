@@ -1,5 +1,7 @@
 # Rock Paper Scissors
 
+[![CI](https://github.com/denizsev/rock_paper_scissors/actions/workflows/ci.yml/badge.svg)](https://github.com/denizsev/rock_paper_scissors/actions/workflows/ci.yml)
+
 Rock Paper Scissors against the computer. First to 3 points wins.
 
 **[Play it →](https://denizsev.github.io/rock_paper_scissors/)**
